@@ -40,5 +40,5 @@ pip install -e ".[parakeet]"        # Parakeet (Apple Silicon)
 ## Need Help?
 
 - Check [Troubleshooting](./TROUBLESHOOTING.md) for common issues
-- Open a [GitHub Issue](https://github.com/jvogan/whisper-hud/issues)
+- Open a [GitHub Issue](https://github.com/OliverNyx/WhisperHUD/issues)
 - See [CONTRIBUTING](../CONTRIBUTING.md) to help improve WhisperHUD

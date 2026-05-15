@@ -3,8 +3,8 @@
 ## Setup
 
 ```bash
-git clone https://github.com/jvogan/whisper-hud.git
-cd whisper-hud
+git clone https://github.com/OliverNyx/WhisperHUD.git
+cd WhisperHUD
 ./install.sh
 ```
 

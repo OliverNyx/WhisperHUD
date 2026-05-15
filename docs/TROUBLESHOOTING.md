@@ -263,7 +263,7 @@ Then select **Parakeet** again and download a model.
 
 If your issue isn't listed here:
 
-1. **Check existing issues**: [GitHub Issues](https://github.com/jvogan/whisper-hud/issues)
+1. **Check existing issues**: [GitHub Issues](https://github.com/OliverNyx/WhisperHUD/issues)
 2. **Search discussions**: Others may have solved the same problem
 3. **Open a new issue**: Include:
    - macOS version
