@@ -10,8 +10,8 @@
   <img src="https://img.shields.io/badge/python-3.11+-blue.svg" alt="Python 3.11+">
   <img src="https://img.shields.io/badge/platform-macOS-lightgrey.svg" alt="Platform: macOS">
   <img src="https://img.shields.io/badge/license-MIT-yellow.svg" alt="License: MIT">
-  <img src="https://img.shields.io/github/actions/workflow/status/jvogan/whisper-hud/lint.yml?label=lint" alt="Lint Status">
-  <img src="https://img.shields.io/github/actions/workflow/status/jvogan/whisper-hud/test.yml?label=tests" alt="Test Status">
+  <img src="https://img.shields.io/github/actions/workflow/status/OliverNyx/WhisperHUD/lint.yml?label=lint" alt="Lint Status">
+  <img src="https://img.shields.io/github/actions/workflow/status/OliverNyx/WhisperHUD/test.yml?label=tests" alt="Test Status">
 </p>
 
 <p align="center">

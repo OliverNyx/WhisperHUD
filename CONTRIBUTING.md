@@ -10,8 +10,8 @@ See `docs/DEVELOPER.md` for local setup, lint, and test commands.
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/jvogan/whisper-hud.git
-   cd whisper-hud
+   git clone https://github.com/OliverNyx/WhisperHUD.git
+   cd WhisperHUD
    ```
 
 2. **Run the install script**
