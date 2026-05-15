@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.11"
 authors = [
-    {name = "Whisper HUD Contributors"}
+    {name = "olivernyx"}
 ]
 keywords = [
     "voice-to-text",
@@ -83,11 +83,11 @@ parakeet = [
 ]
 
 [project.urls]
-Homepage = "https://jvogan.github.io/whisper-hud/"
-Documentation = "https://github.com/jvogan/whisper-hud#readme"
-Repository = "https://github.com/jvogan/whisper-hud.git"
-Issues = "https://github.com/jvogan/whisper-hud/issues"
-Changelog = "https://github.com/jvogan/whisper-hud/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/OliverNyx/WhisperHUD"
+Documentation = "https://github.com/OliverNyx/WhisperHUD#readme"
+Repository = "https://github.com/OliverNyx/WhisperHUD.git"
+Issues = "https://github.com/OliverNyx/WhisperHUD/issues"
+Changelog = "https://github.com/OliverNyx/WhisperHUD/blob/main/CHANGELOG.md"
 
 [project.scripts]
 whisper-hud = "whisper_hud.main:run"
