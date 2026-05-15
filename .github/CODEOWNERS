@@ -2,15 +2,15 @@
 # These users will be requested for review when PRs modify matching paths
 
 # Default owners for everything
-* @jvogan
+* @OliverNyx
 
 # Core application code
-/whisper-hud/whisper_hud/ @jvogan
+/whisper-hud/whisper_hud/ @OliverNyx
 
 # CI/CD configuration
-/.github/ @jvogan
+/.github/ @OliverNyx
 
 # Documentation
-/README.md @jvogan
-/CHANGELOG.md @jvogan
-/CONTRIBUTING.md @jvogan
+/README.md @OliverNyx
+/CHANGELOG.md @OliverNyx
+/CONTRIBUTING.md @OliverNyx
