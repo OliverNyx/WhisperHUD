@@ -34,7 +34,7 @@ import xml.etree.ElementTree as ET
 from xml.dom import minidom
 
 # Configuration
-GITHUB_REPO = "jvogan/whisper-hud"
+GITHUB_REPO = "OliverNyx/WhisperHUD"
 GITHUB_RELEASES_URL = f"https://github.com/{GITHUB_REPO}/releases"
 DOWNLOAD_BASE_URL = f"https://github.com/{GITHUB_REPO}/releases/download"
 APPCAST_FILENAME = "appcast.xml"

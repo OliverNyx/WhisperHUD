@@ -3356,7 +3356,7 @@ class WhisperHUDApp(rumps.App):
         """Open the GitHub repository in browser."""
         import subprocess
 
-        subprocess.run(["open", "https://github.com/jvogan/whisper-hud"], capture_output=True)
+        subprocess.run(["open", "https://github.com/OliverNyx/WhisperHUD"], capture_output=True)
 
     def _show_system_info(self, sender):
         """Show system information dialog."""
@@ -3435,7 +3435,7 @@ class WhisperHUDApp(rumps.App):
         if response == 0:  # "Open GitHub Releases" clicked
             import subprocess
 
-            subprocess.run(["open", "https://github.com/jvogan/whisper-hud/releases"], capture_output=True)
+            subprocess.run(["open", "https://github.com/OliverNyx/WhisperHUD/releases"], capture_output=True)
 
     def _play_completion_sound(self):
         """Play a short system sound on successful completion."""
