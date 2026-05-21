@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/social/readme_banner.png" alt="WhisperHUD - voice to text, invisibly" width="800">
+  <img src="assets/demo.svg" alt="WhisperHUD demo — hold hotkey, speak, text appears" width="800">
 </p>
 
 <p align="center">
@@ -22,9 +22,7 @@
 
 ---
 
-<p align="center">
-  <img src="assets/demo.svg" alt="WhisperHUD demo — hold hotkey, speak, text appears" width="800">
-</p>
+
 
 ---
 
